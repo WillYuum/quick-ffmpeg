@@ -7,7 +7,8 @@
     "vidtweak": "node ./cli/index.js",
     "vidtweak:slowmo": "node ./cli/index.js --bind slowmo",
     "vidtweak:speed": "node ./cli/index.js --bind speed",
-    "vidtweak:server": "node ./adapters/http/server.js"
+    "vidtweak:server": "node ./adapters/http/server.js",
+    "vidtweak:list-binds": "node ./cli/index.js --list-binds"
   },
   "author": "",
   "license": "ISC",

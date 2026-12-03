@@ -10,6 +10,22 @@ function validateSpeed(speed, min, max, actionName) {
     }
 }
 
+function getVideoBitrate(metadata) {
+    const videoStream = metadata?.streams?.find((stream) => stream.codec_type === 'video');
+
+    const sourceVideoBitrate = Number(
+        videoStream?.bit_rate ||
+        metadata?.format?.bit_rate ||
+        0
+    );
+
+    if (!sourceVideoBitrate || Number.isNaN(sourceVideoBitrate)) {
+        return null;
+    }
+
+    return `${Math.round(sourceVideoBitrate / 1000)}k`;
+}
+
 function getVideoMetadata(command) {
     command.setFfprobePath(ffprobePath);
     return new Promise((resolve, reject) => {
@@ -84,4 +100,5 @@ module.exports = {
     validateSpeed,
     getVideoMetadata,
     applySpeedFilters,
+    getVideoBitrate,
 };

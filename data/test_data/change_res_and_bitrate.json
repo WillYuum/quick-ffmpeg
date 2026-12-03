@@ -3,12 +3,12 @@
     "actions": [
         {
             "type": "reduceVideoBitrate",
-            "reductionPercentage": 75
+            "reductionPercentage": 97
         },
         {
             "type": "changeResolution",
             "width": 1920,
-            "height": 1080
+            "height": 1440
         }
     ]
 }

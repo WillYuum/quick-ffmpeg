@@ -4,7 +4,7 @@
   "actions": [
     {
       "type": "changeSpeed",
-      "speed": 5.55,
+      "speed": 5.00,
       "with_minterpolate": false
     }
   ]

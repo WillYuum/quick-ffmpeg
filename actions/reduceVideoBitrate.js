@@ -27,9 +27,9 @@ function reduceVideoBitrate(command, action, inputFilePath) {
 
             const reductionInput = action.reductionPercentage;
             console.log(`Reducing bitrate by: ${reductionInput}`);
-            const validOptions = [25, 50, 75];
+            const validOptions = [25, 50, 75, 97];
             if (!validOptions.includes(reductionInput)) {
-                console.log('Invalid input. Please enter 25, 50, or 75.');
+                console.log('Invalid input. Please enter 25, 50, 75, or 97.');
                 return reject(new Error('Invalid reduction percentage.'));
             }
 
