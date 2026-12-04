@@ -5,7 +5,8 @@ function trim(command, action, inputFilePath) {
         return command;
     }
 
-    command.setStartTime(action.startTime);
+    // Use seekInput for more accurate trimming (seeks before input, not after)
+    command.seekInput(action.startTime);
     if (action.endTime.trim() !== '') {
         const durationDiff = getDurationDifference(action.startTime, action.endTime);
         if (durationDiff <= 0) {
